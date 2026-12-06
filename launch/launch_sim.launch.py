@@ -48,6 +48,12 @@ def generate_launch_description():
                                    '-z', '0.1'],
                         output='screen')
 
+    cmd_vel_bridge = Node(
+        package='ros_gz_bridge',
+        executable='parameter_bridge',
+        arguments=['/cmd_vel@geometry_msgs/msg/Twist]gz.msgs.Twist'],
+        output='screen')
+
 
 
     # Launch them all!
@@ -56,4 +62,5 @@ def generate_launch_description():
         world_arg,
         gazebo,
         spawn_entity,
+        cmd_vel_bridge,
     ])

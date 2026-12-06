@@ -50,7 +50,7 @@
 
     <gazebo reference="chassis">
     <!-- Gazebo-specific parameters for that link -->
-      <material>Gazebo/White</material/>
+      <material>Gazebo/White</material>
     </gazebo>
 
     <!-- Left WHEEL -->
@@ -82,7 +82,7 @@
     </link>
       <gazebo reference="left_wheel">
     <!-- Gazebo-specific parameters for that link -->
-      <material>Gazebo/Blue</material/>
+      <material>Gazebo/Blue</material>
     </gazebo>
 
     <!-- Right WHEEL -->
@@ -114,7 +114,7 @@
     </link>
    <gazebo reference="right_wheel">
     <!-- Gazebo-specific parameters for that link -->
-      <material>Gazebo/Blue</material/>
+      <material>Gazebo/Blue</material>
     </gazebo>
 
     <!--caster,wheel-->
@@ -146,6 +146,6 @@
     </link>
        <gazebo reference="caster_wheel">
     <!-- Gazebo-specific parameters for that link -->
-      <material>Gazebo/White</material/>
+      <material>Gazebo/White</material>
     </gazebo>
 </robot>
